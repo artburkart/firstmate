@@ -1,0 +1,72 @@
+Firstmate resolver against a disposable localhost System One endpoint
+
+$ bin/fm-dispatch-resolve.sh data/clear-sample/brief.md --project sample
+dispatch-resolve:
+  status: clear
+  model: synthetic-choice-model   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Follow the sample profile)   confidence: 0.91
+  probabilities: rule_1=0.91 rule_2=0 rule_3=0 default=0.08999999999999997
+  note: rule matched
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  profile: --harness 'codex' --model 'gpt-5' --effort 'medium'
+{"task":"clear-sample","status":"clear","profile":{"harness":"codex","model":"gpt-5","effort":"medium"},"confidence":0.91,"suggested":null}
+$ bin/fm-dispatch-resolve.sh data/suggestion/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-choice-model   latency_ms: 8   tokens: -/-
+  rule: rule_1 (Follow the sample profile)   confidence: 0.41
+  probabilities: rule_1=0.41 rule_2=0 rule_3=0 default=0.5900000000000001
+  reason: confidence 0.41 below floor 0.6
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"suggestion","status":"ambiguous","profile":null,"confidence":0.41,"suggested":{"harness":"codex","model":"gpt-5","effort":"medium"}}
+$ bin/fm-dispatch-resolve.sh data/alternates/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-choice-model   latency_ms: 7   tokens: -/-
+  rule: rule_2 (Compare multiple profiles)   confidence: 0.41
+  probabilities: rule_1=0 rule_2=0.41 rule_3=0 default=0.5900000000000001
+  reason: confidence 0.41 below floor 0.6
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"alternates","status":"ambiguous","profile":null,"confidence":0.41,"suggested":null}
+$ bin/fm-dispatch-resolve.sh data/alternates/brief.md --project sample
+dispatch-resolve:
+  status: escalate
+  model: synthetic-choice-model   latency_ms: 7   tokens: -/-
+  rule: rule_3 (Requires approval)   confidence: 0.93
+  probabilities: rule_1=0 rule_2=0 rule_3=0.93 default=0.06999999999999995
+  reason: rule requires the captain's explicit approval before dispatch
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"alternates","status":"escalate","profile":null,"confidence":0.93,"suggested":{"harness":"codex","model":"gpt-5","effort":"high"}}
+$ bin/fm-dispatch-resolve.sh data/alternates/brief.md --project sample
+dispatch-resolve:
+  status: error
+  model: synthetic-choice-model   latency_ms: 6   tokens: -/-
+  rule: absent_rule (No listed rule applies to this task.)   confidence: 0.88
+  probabilities: rule_1=0.88 rule_2=0 rule_3=0 default=0.12
+  reason: rule absent_rule is not in the rules file
+{"task":"alternates","status":"error","profile":null,"confidence":0.88,"suggested":null}
+$ bin/fm-dispatch-resolve.sh data/alternates/brief.md --project sample
+dispatch-resolve: error (http 503 after 7 ms)
+dispatch-resolve:
+  status: error
+  reason: http 503 after 7 ms
+{"task":"alternates","status":"error","profile":null,"confidence":null,"suggested":null}
+$ bin/fm-dispatch-resolve.sh data/alternates/brief.md --project sample
+dispatch-resolve: off (TYPESAFE_API_KEY absent from the environment and {run-worktree}/.l/.env)
+{"task":"alternates","status":"off","profile":null,"confidence":null,"suggested":null}
+RESULT resolver pass
+
+Declared account expansion via local quota-axi and two credential-free account directories
+
+\$ bin/fm-dispatch-resolve.sh data/accounts/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-choice-model   latency_ms: 8   tokens: -/-
+  rule: rule_1 (Follow the sample profile)   confidence: 0.41
+  probabilities: rule_1=0.41 rule_2=0 rule_3=0 default=0.5900000000000001
+  reason: confidence 0.41 below floor 0.6
+  candidate: claude:fable  provider=claude  account={run-worktree}/.l/account-a  -> eligible, unranked: provider claude unmeasured (unknown): disclosed uncertainty
+  candidate: claude:fable  provider=claude  account={run-worktree}/.l/account-b  -> eligible, unranked: provider claude unmeasured (unknown): disclosed uncertainty
+{"task":"accounts","status":"ambiguous","profile":null,"confidence":0.41,"suggested":{"harness":"claude","model":"fable","effort":"xhigh"}}
+RESULT accounts pass
