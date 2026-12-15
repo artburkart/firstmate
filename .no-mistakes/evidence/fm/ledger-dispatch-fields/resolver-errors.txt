@@ -1,0 +1,11 @@
+Resolver error before and after validating the provider answer
+{"task":"ledger-error-trial","status":"error","profile":null,"confidence":null,"suggested":null}
+dispatch-resolve: error (response is not a rule Choice answer)
+dispatch-resolve:
+  status: error
+  reason: response is not a rule Choice answer
+{"task":"ledger-error-trial","status":"error","profile":null,"confidence":0.73,"suggested":null}
+dispatch-resolve: error (quota-axi not installed)
+dispatch-resolve:
+  status: error
+  reason: quota-axi not installed

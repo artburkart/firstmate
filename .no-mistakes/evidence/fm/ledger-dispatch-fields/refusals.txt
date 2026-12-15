@@ -1,0 +1,9 @@
+error: --dispatch-override default is reserved for launches that follow the resolved profile; state a reason
+exit=1
+error: launch flags do not match the clear dispatch selection --harness codex --model gpt-5.4 --effort medium recorded in {run-worktree}/.v/l/data/clear/dispatch-resolution.json; pass those flags with no raw launch command, or record this task's override with --dispatch-override <reason>
+exit=1
+error: config/crew-dispatch.json is active and task missing has no recorded dispatch resolution; run bin/fm-dispatch-resolve.sh {run-worktree}/.v/l/data/missing/brief.md --project <name> first
+exit=1
+error: malformed dispatch resolution {run-worktree}/.v/l/data/malformed/dispatch-resolution.json for task malformed; rerun bin/fm-dispatch-resolve.sh {run-worktree}/.v/l/data/malformed/brief.md --project <name>
+exit=1
+No worker metadata, tmux worker window, or dispatch event was produced by the refused launches.

@@ -1,0 +1,29 @@
+Real fm-dispatch-resolve.sh with real curl and a localhost System One endpoint
+{"task":"clear","status":"clear","profile":{"harness":"codex","model":"gpt-5.4","effort":"medium"},"confidence":0.94,"suggested":null}
+{"task":"manual","status":"ambiguous","profile":null,"confidence":0.42,"suggested":{"harness":"codex","model":"gpt-5.4","effort":"medium"}}
+{"task":"multi","status":"ambiguous","profile":null,"confidence":0.44,"suggested":null}
+{"task":"disabled","status":"off","profile":null,"confidence":null,"suggested":null}
+dispatch-resolve:
+  status: clear
+  model: lab-router   latency_ms: 9   tokens: -/-
+  rule: rule_1 (Change an existing label)   confidence: 0.94
+  probabilities: rule_1=0.94 rule_2=0.04 default=0.02
+  note: rule matched
+  candidate: codex:gpt-5.4  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  profile: --harness 'codex' --model 'gpt-5.4' --effort 'medium'
+dispatch-resolve:
+  status: ambiguous
+  model: lab-router   latency_ms: 8   tokens: -/-
+  rule: rule_1 (Change an existing label)   confidence: 0.42
+  probabilities: rule_1=0.42 rule_2=0.36 default=0.22
+  reason: confidence 0.42 below floor 0.6
+  candidate: codex:gpt-5.4  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+dispatch-resolve:
+  status: ambiguous
+  model: lab-router   latency_ms: 9   tokens: -/-
+  rule: rule_2 (Investigate the menu)   confidence: 0.44
+  probabilities: rule_1=0.36 rule_2=0.44 default=0.2
+  reason: confidence 0.44 below floor 0.6
+  candidate: codex:gpt-5.4  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  candidate: codex:gpt-5.4  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+dispatch-resolve: off (TYPESAFE_API_KEY absent from the environment and {run-worktree}/.v/l/.env)

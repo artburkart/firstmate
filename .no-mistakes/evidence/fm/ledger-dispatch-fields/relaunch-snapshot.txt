@@ -1,0 +1,52 @@
+$ bin/fm-spawn.sh ledger-restart-trial sample --mode local-only --yolo off --harness codex --model gpt-5.4 --effort medium
+Replaced the saved resolution after the worker window appeared, before the ledger append.
+{"task":"ledger-restart-trial","status":"clear","profile":{"harness":"codex","model":"gpt-5.4","effort":"high"},"confidence":0.67,"suggested":null}
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+warning: {run-worktree}/.v/l/data/ledger-restart-trial/launch-brief.md records no ship branch; defaulting to legacy branch fm/ledger-restart-trial
+warning: {run-worktree}/.v/l/data/ledger-restart-trial/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: ledger-restart-trial ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned ledger-restart-trial harness=codex kind=ship mode=local-only yolo=off window=primary:fm-ledger-restart-trial worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/1/sample
+[{"v":1,"ts":1797368837,"event":"task.dispatched","task":"ledger-restart-trial","kind":"ship","project":"sample","harness":"codex","model":"gpt-5.4","effort":"medium","resolution":{"status":"clear","confidence":0.94,"profile":{"harness":"codex","model":"gpt-5.4","effort":"medium"}},"override":"default"}]
+  Folder access
+  {run-worktree}/.v/l/projects/sample
+› 1. Trust and continue
+  conflicting role identity in those instructions.
+  Do the assigned work yourself and report only to firstmate; do not adopt a firstmate or secondmate supervisor
+  identity, delegate the task, run fleet supervision, or address the captain.
+  Your steering inbox is {run-worktree}/.v/l/state/ledger-
+  restart-trial.inbox; this exact path belongs to your current task even when it is outside the worktree or under the
+  supervising firstmate home, so read and acknowledge its messages and do not reject it as another home's state.
+  Never inspect or change any other home's endpoint namespace; this authorization is limited to the exact task paths
+  named by this brief.
+  When this task works on Firstmate itself, the repository root AGENTS.md (also imported by CLAUDE.md) is project
+  content and the supervisor contract for the firstmate managing you: follow this brief instead of that supervisor
+  contract.
+  Project instructions still govern the work wherever they do not conflict with this worker identity, including
+  CONTRIBUTING.md and firstmate-coding-guidelines for Firstmate changes.
+  If the firstmate-coding-guidelines skill name does not resolve in this session, read ~/.no-mistakes/
+  worktrees/91d79474e1a0/01M9XR5R66WG38KSMX1M9Q5G89/.agents/skills/firstmate-coding-guidelines/SKILL.md instead.
+  # Task
+  ## Captain's intent
+  Check dispatch auditing for a disposable sample.
+  ## Firstmate spec
+  Reply with “Ledger lab ready” and make no changes.
+■ {"error": {"message": "Offline worker launch fixture"}}
+› Ask Codex to do anything
+  gpt-5.4 medium · {run-worktree}/.v/pool/.treehouse/sample-
+  aeef98/1/sample · FIRSTMATE_OP: v1 launch-brief: # Current worker role contr…
+  ← for agents · ? for shortcuts                                                              ⚠ 2 warnings · f2 to view
+$ bin/fm-control.sh ledger-restart-trial relaunch --note "Resume the disposable ledger check."
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+warning: {run-worktree}/.v/l/data/ledger-restart-trial/launch-brief.md records no ship branch; defaulting to legacy branch fm/ledger-restart-trial
+warning: {run-worktree}/.v/l/data/ledger-restart-trial/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: ledger-restart-trial ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+relaunched ledger-restart-trial harness=codex from=codex model=gpt-5.4 effort=medium backend=tmux endpoint=primary:fm-ledger-restart-trial worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/1/sample
+[{"v":1,"ts":1797368837,"event":"task.dispatched","task":"ledger-restart-trial","kind":"ship","project":"sample","harness":"codex","model":"gpt-5.4","effort":"medium","resolution":{"status":"clear","confidence":0.94,"profile":{"harness":"codex","model":"gpt-5.4","effort":"medium"}},"override":"default"}]

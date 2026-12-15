@@ -1,0 +1,179 @@
+
+$ fm-spawn.sh clear sample --mode local-only --yolo off --harness codex --model gpt-5.4 --effort medium
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+warning: {run-worktree}/.v/l/data/clear/launch-brief.md records no ship branch; defaulting to legacy branch fm/clear
+warning: {run-worktree}/.v/l/data/clear/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: clear ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned clear harness=codex kind=ship mode=local-only yolo=off window=primary:fm-clear worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/1/sample
+window=primary:fm-clear
+harness=codex
+branch=fm/clear
+model=gpt-5.4
+effort=medium
+bash bash 120x40
+fm-clear codex 120x40
+[{"v":1,"ts":1797368762,"event":"task.dispatched","task":"clear","kind":"ship","project":"sample","harness":"codex","model":"gpt-5.4","effort":"medium","resolution":{"status":"clear","confidence":0.94,"profile":{"harness":"codex","model":"gpt-5.4","effort":"medium"}},"override":"default"}]
+
+$ fm-spawn.sh manual sample --mode local-only --yolo off --harness codex --model gpt-5.4 --effort high --dispatch-override needs\ deeper\ reasoning
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+warning: {run-worktree}/.v/l/data/manual/launch-brief.md records no ship branch; defaulting to legacy branch fm/manual
+warning: {run-worktree}/.v/l/data/manual/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: manual ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned manual harness=codex kind=ship mode=local-only yolo=off window=primary:fm-manual worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/2/sample
+window=primary:fm-manual
+harness=codex
+branch=fm/manual
+model=gpt-5.4
+effort=high
+bash bash 120x40
+fm-clear codex 120x40
+fm-manual codex 120x40
+[{"v":1,"ts":1797368766,"event":"task.dispatched","task":"manual","kind":"ship","project":"sample","harness":"codex","model":"gpt-5.4","effort":"high","resolution":{"status":"ambiguous","confidence":0.42,"profile":{"harness":"codex","model":"gpt-5.4","effort":"medium"}},"override":"needs deeper reasoning"}]
+
+$ fm-spawn.sh legacy sample --mode local-only --yolo off --harness codex
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.v/l/data/legacy/launch-brief.md records no ship branch; defaulting to legacy branch fm/legacy
+warning: {run-worktree}/.v/l/data/legacy/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: legacy ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned legacy harness=codex kind=ship mode=local-only yolo=off window=primary:fm-legacy worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/3/sample
+window=primary:fm-legacy
+harness=codex
+branch=fm/legacy
+model=default
+effort=default
+bash bash 120x40
+fm-clear codex 120x40
+fm-manual codex 120x40
+fm-legacy codex 120x40
+[{"v":1,"ts":1797368770,"event":"task.dispatched","task":"legacy","kind":"ship","project":"sample","harness":"codex","model":null,"effort":null,"resolution":{"status":"clear","confidence":null,"profile":{"harness":"codex","model":null,"effort":null}},"override":"default"}]
+
+$ fm-spawn.sh missing sample --mode local-only --yolo off --harness codex
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.v/l/data/missing/launch-brief.md records no ship branch; defaulting to legacy branch fm/missing
+warning: {run-worktree}/.v/l/data/missing/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: missing ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned missing harness=codex kind=ship mode=local-only yolo=off window=primary:fm-missing worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/4/sample
+window=primary:fm-missing
+harness=codex
+branch=fm/missing
+model=default
+effort=default
+bash bash 120x40
+fm-clear codex 120x40
+fm-manual codex 120x40
+fm-legacy codex 120x40
+fm-missing codex 120x40
+[{"v":1,"ts":1797368774,"event":"task.dispatched","task":"missing","kind":"ship","project":"sample","harness":"codex","model":null,"effort":null,"resolution":null,"override":null}]
+[{"v":1,"ts":1797368774,"event":"task.dispatched","task":"mate-import","kind":"secondmate","project":null,"harness":"codex","model":null,"effort":null,"resolution":null,"override":null}]
+
+$ fm-spawn.sh noledger sample --mode local-only --yolo off --harness codex
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.v/l
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.v/l/data/noledger/launch-brief.md records no ship branch; defaulting to legacy branch fm/noledger
+warning: {run-worktree}/.v/l/data/noledger/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: noledger ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned noledger harness=codex kind=ship mode=local-only yolo=off window=primary:fm-noledger worktree={run-worktree}/.v/pool/.treehouse/sample-aeef98/5/sample
+window=primary:fm-noledger
+harness=codex
+branch=fm/noledger
+model=default
+effort=default
+bash bash 120x40
+fm-clear codex 120x40
+fm-manual codex 120x40
+fm-legacy codex 120x40
+fm-missing codex 120x40
+fm-noledger codex 120x40
+[]
+The ledger stayed byte-identical after launching with the opt-in removed.
+Codex clear pane
+
+  Folder access
+  {run-worktree}/.v/pool/.treehouse/sample-aeef98/1/sample
+
+  Note: You’re in a subdirectory of a Git project. Trusting will apply to the repository root:
+  {run-worktree}/.v/l/projects/sample
+
+  Trust this folder? Codex can read, edit, and run files here, subject to your permission settings. Folder settings
+  can run code automatically, even without a model request. Continue only if you trust these files. Your trust
+  decision will be saved.
+
+› 1. Trust and continue
+  2. Back to Agent Command Center
+
+  enter continue · esc back · ^c quit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Codex noledger pane
+onit@cd5e2deb2752:{run-worktree}/.v/l/projects/sample$ treeho
+use get
+🌳 Setting up worktree...
+🌳 Entered worktree at {run-worktree}/.v/pool/.treehouse/samp
+le-aeef98/5/sample. Type 'exit' to return.
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ cd -- '{run-worktree}/.v/pool/.treehouse/sampl
+e-aeef98/5/sample'
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ export GOTMPDIR=/tmp/fm-noledger/gotmp
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ export COMPACT_ADVISER_DISABLE=1
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ export FM_TASK_ID=noledger
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ export FM_HOME='{run-worktree}/.v/l'
+onit@cd5e2deb2752:{run-worktree}/.v/pool/.treehouse/sample-ae
+ef98/5/sample$ . '/tmp/fm-noledger+c33c67f3afafe9cadcffeb9942147566275bd111fe46cec807741befa3d3344c/launch.s1797368777.8
+71951.8161.sh'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
