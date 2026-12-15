@@ -1,0 +1,236 @@
+
+=== clear ===
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/clear/brief.md --project sample
+dispatch-resolve:
+  status: clear
+  model: synthetic-router   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Synthetic task)   confidence: 0.9
+  probabilities: rule_1=0.9 default=0.1
+  note: rule matched
+  candidate: pi:-  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  profile: --harness 'pi' --effort 'high'
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"clear","status":"clear","profile":{"harness":"pi","model":null,"effort":"high"},"confidence":0.9,"suggested":null}
+$ bin/fm-spawn.sh clear {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+warning: {run-worktree}/.l.BaBmoB/fm/data/clear/launch-brief.md records no ship branch; defaulting to legacy branch fm/clear
+warning: {run-worktree}/.l.BaBmoB/fm/data/clear/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: clear ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned clear harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-clear worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/1/sample
+Exit 0
+Private pane fm-clear 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372817, "event": "task.dispatched", "task": "clear", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "high", "resolution": {"status": "clear", "confidence": 0.9, "profile": {"harness": "pi", "model": null, "effort": "high"}}, "override": "default"}]
+OBSERVED PASS clear
+
+=== override ===
+$ bin/fm-spawn.sh override {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort medium
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+error: launch flags do not match the clear dispatch selection --harness pi --effort high recorded in {run-worktree}/.l.BaBmoB/fm/data/override/dispatch-resolution.json; pass those flags with no raw launch command, or record this task's override with --dispatch-override <reason>
+Exit 1
+$ bin/fm-spawn.sh override {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort medium --dispatch-override default
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: --dispatch-override default is reserved for launches that follow the resolved profile; state a reason
+Exit 1
+$ bin/fm-spawn.sh override {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort medium --dispatch-override "Need \"medium\" for a controlled replay"
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/override/launch-brief.md records no ship branch; defaulting to legacy branch fm/override
+warning: {run-worktree}/.l.BaBmoB/fm/data/override/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: override ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned override harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-override worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/2/sample
+Exit 0
+Private pane fm-override 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372822, "event": "task.dispatched", "task": "override", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "medium", "resolution": {"status": "clear", "confidence": 0.9, "profile": {"harness": "pi", "model": null, "effort": "high"}}, "override": "Need \"medium\" for a controlled replay"}]
+OBSERVED PASS override
+
+=== abstention ===
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/abstain/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-router   latency_ms: 8   tokens: -/-
+  rule: rule_1 (Synthetic task)   confidence: 0.41
+  probabilities: rule_1=0.51 default=0.49
+  reason: confidence 0.41 below floor 0.6
+  candidate: pi:-  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  candidate: claude:sonnet  provider=claude  -> eligible (quota ranking off: home declares a single shared quota)
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"abstain","status":"ambiguous","profile":null,"confidence":0.41,"suggested":null}
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/abstain/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-router   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Synthetic task)   confidence: 0.41
+  probabilities: rule_1=0.51 default=0.49
+  reason: confidence 0.41 below floor 0.6
+  candidate: pi:-  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"abstain","status":"ambiguous","profile":null,"confidence":0.41,"suggested":{"harness":"pi","model":null,"effort":"low"}}
+$ bin/fm-spawn.sh abstain {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/abstain/launch-brief.md records no ship branch; defaulting to legacy branch fm/abstain
+warning: {run-worktree}/.l.BaBmoB/fm/data/abstain/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: abstain ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned abstain harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-abstain worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/3/sample
+Exit 0
+Private pane fm-abstain 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372826, "event": "task.dispatched", "task": "abstain", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "high", "resolution": {"status": "ambiguous", "confidence": 0.41, "profile": {"harness": "pi", "model": null, "effort": "low"}}, "override": null}]
+OBSERVED PASS abstention
+
+=== fallback ===
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/fallback/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-router   latency_ms: 6   tokens: -/-
+  rule: rule_2 (A task with a quota floor)   confidence: 0.66
+  probabilities: rule_1=0.45 rule_2=0.08 default=0.47
+  reason: rule_2 probability 0.08 below its floor 0.1; no other option clears its own floor
+  candidate: claude:sonnet  provider=claude  account=ordinary  scope=all_models  remaining=15%  spendPriority=0.5  runway=through_reset  -> eligible
+  candidate: claude:sonnet  provider=claude  account={run-worktree}/.l.BaBmoB/extra-claude  scope=all_models  remaining=15%  spendPriority=0.5  runway=through_reset  -> eligible
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"fallback","status":"ambiguous","profile":null,"confidence":0.66,"suggested":{"harness":"claude","model":"sonnet","effort":"high"}}
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/fallback/brief.md --project sample
+dispatch-resolve:
+  status: escalate
+  model: synthetic-router   latency_ms: 7   tokens: -/-
+  rule: rule_1 (A task with strict confidence)   confidence: 0.76
+  probabilities: rule_1=0.76 rule_2=0.18 default=0.06
+  fallback: rule_2 (A task with a quota floor) probability 0.18 clears its floor 0.1; rule_1 probability 0.76 is below its floor 0.9
+  reason: no rankable eligible candidate
+  note: rule rule_2 floor all_models below 25%: fall through to default
+  candidate: codex:synthetic-model  provider=codex  scope=all_models  remaining=0%  spendPriority=-  runway=exhausted_now  -> not eligible: runway exhausted_now at all_models
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"fallback","status":"escalate","profile":null,"confidence":0.76,"suggested":{"harness":"codex","model":"synthetic-model","effort":"low"}}
+$ bin/fm-spawn.sh fallback {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort medium
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/fallback/launch-brief.md records no ship branch; defaulting to legacy branch fm/fallback
+warning: {run-worktree}/.l.BaBmoB/fm/data/fallback/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: fallback ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned fallback harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-fallback worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/4/sample
+Exit 0
+Private pane fm-fallback 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372831, "event": "task.dispatched", "task": "fallback", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "medium", "resolution": {"status": "escalate", "confidence": 0.76, "profile": {"harness": "codex", "model": "synthetic-model", "effort": "low"}}, "override": null}]
+OBSERVED PASS fallback
+
+=== errors ===
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/resolver-error/brief.md --project sample
+dispatch-resolve: error (response is not a rule Choice answer)
+dispatch-resolve:
+  status: error
+  reason: response is not a rule Choice answer
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"resolver-error","status":"error","profile":null,"confidence":null,"suggested":null}
+$ bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/resolver-error/brief.md --project sample
+dispatch-resolve: error (quota-axi --json failed)
+dispatch-resolve:
+  status: error
+  reason: quota-axi --json failed
+Exit 0
+Loopback POST /v1/systemone received for synthetic-router.
+Saved decision {"task":"resolver-error","status":"error","profile":null,"confidence":0.91,"suggested":null}
+$ bin/fm-spawn.sh resolver-error {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/resolver-error/launch-brief.md records no ship branch; defaulting to legacy branch fm/resolver-error
+warning: {run-worktree}/.l.BaBmoB/fm/data/resolver-error/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: resolver-error ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned resolver-error harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-resolver-error worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/5/sample
+Exit 0
+Private pane fm-resolver-error 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372835, "event": "task.dispatched", "task": "resolver-error", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": null, "resolution": {"status": "error", "confidence": 0.91, "profile": null}, "override": null}]
+OBSERVED PASS errors
+
+=== invalid ===
+$ bin/fm-spawn.sh duplicate {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: malformed dispatch resolution {run-worktree}/.l.BaBmoB/fm/data/duplicate/dispatch-resolution.json for task duplicate; rerun bin/fm-dispatch-resolve.sh {run-worktree}/.l.BaBmoB/fm/data/duplicate/brief.md --project <name>
+Exit 1
+$ bin/fm-spawn.sh duplicate {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/duplicate/launch-brief.md records no ship branch; defaulting to legacy branch fm/duplicate
+warning: {run-worktree}/.l.BaBmoB/fm/data/duplicate/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: duplicate ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned duplicate harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-duplicate worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/6/sample
+Exit 0
+Private pane fm-duplicate 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372840, "event": "task.dispatched", "task": "duplicate", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "high", "resolution": null, "override": null}]
+OBSERVED PASS invalid
+
+=== snapshot ===
+$ bin/fm-spawn.sh snapshot {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/snapshot/launch-brief.md records no ship branch; defaulting to legacy branch fm/snapshot
+warning: {run-worktree}/.l.BaBmoB/fm/data/snapshot/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: snapshot ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned snapshot harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-snapshot worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/7/sample
+Exit 0
+Private pane fm-snapshot 120x40 node
+Saved decision {"task": "snapshot", "status": "clear", "profile": {"harness": "pi", "model": null, "effort": "low"}, "confidence": 0.99}
+Ledger rows [{"v": 1, "ts": 1797372845, "event": "task.dispatched", "task": "snapshot", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "high", "resolution": {"status": "clear", "confidence": 0.82, "profile": {"harness": "pi", "model": null, "effort": "high"}}, "override": "default"}]
+OBSERVED PASS snapshot
+
+=== compatibility ===
+$ bin/fm-spawn.sh legacy {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi --effort low
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/legacy/launch-brief.md records no ship branch; defaulting to legacy branch fm/legacy
+warning: {run-worktree}/.l.BaBmoB/fm/data/legacy/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: legacy ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned legacy harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-legacy worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/8/sample
+Exit 0
+Private pane fm-legacy 120x40 node
+Ledger rows [{"v": 1, "ts": 1797372849, "event": "task.dispatched", "task": "legacy", "kind": "ship", "project": "sample", "harness": "pi", "model": null, "effort": "low", "resolution": {"status": "clear", "confidence": null, "profile": {"harness": "pi", "model": null, "effort": "low"}}, "override": "default"}]
+$ bin/fm-fleet-ledger.sh dispatched legacy-producer secondmate "" pi ""
+
+Exit 0
+Legacy call ledger rows [{"v": 1, "ts": 1797372849, "event": "task.dispatched", "task": "legacy-producer", "kind": "secondmate", "project": null, "harness": "pi", "model": null, "effort": null, "resolution": null, "override": null}]
+$ bin/fm-spawn.sh opt-out {run-worktree}/.l.BaBmoB/sample --backend tmux --mode local-only --yolo off --harness pi
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/opt-out/launch-brief.md records no ship branch; defaulting to legacy branch fm/opt-out
+warning: {run-worktree}/.l.BaBmoB/fm/data/opt-out/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: opt-out ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned opt-out harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-opt-out worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/9/sample
+Exit 0
+Private pane fm-opt-out 120x40 node
+Existing ledger bytes remained unchanged after opted-out launch.
+OBSERVED PASS compatibility
+
+=== relaunch ===
+$ bin/fm-spawn.sh relaunch {run-worktree}/.l.BaBmoB/sample "printf 'synthetic manual worker command finished\n'" --backend tmux --mode local-only --yolo off
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/relaunch/launch-brief.md records no ship branch; defaulting to legacy branch fm/relaunch
+warning: {run-worktree}/.l.BaBmoB/fm/data/relaunch/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: relaunch ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned relaunch harness=printf kind=ship mode=local-only yolo=off window=ledger:fm-relaunch worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/10/sample
+Exit 0
+synthetic manual worker command finished
+$ bin/fm-spawn.sh relaunch --relaunch --harness pi --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.l.BaBmoB/fm
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.l.BaBmoB/fm/data/relaunch/launch-brief.md records no ship branch; defaulting to legacy branch fm/relaunch
+warning: {run-worktree}/.l.BaBmoB/fm/data/relaunch/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: relaunch ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned relaunch harness=pi kind=ship mode=local-only yolo=off window=ledger:fm-relaunch worktree={run-worktree}/.l.BaBmoB/treehouse/.treehouse/sample-577aa6/10/sample
+Exit 0
+Existing ledger bytes remained unchanged after relaunch.
+OBSERVED PASS relaunch
