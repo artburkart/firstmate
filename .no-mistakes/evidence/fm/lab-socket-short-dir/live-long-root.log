@@ -1,0 +1,11 @@
+# XDG_CONFIG_HOME bytes: 61; lab socket would be 110
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+provision rc=1
+drwx------ 2 onit onit 4096 Dec 16 03:37 /tmp/fmh.HRhmTq
+drwx------ 2 onit onit 4096 Dec 16 03:47 /tmp/fmh.SQHYsg
+Error: Custom { kind: InvalidInput, error: "local socket name length exceeds capacity of sun_path of sockaddr_un" }
+run rc=1
+fm-herdr-lab: missing fleet-state tripwire for 'fm-lab-longpath-209025'; refusing destructive calls
+teardown rc=1
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg

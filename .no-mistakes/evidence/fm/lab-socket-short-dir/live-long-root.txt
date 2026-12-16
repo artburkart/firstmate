@@ -1,0 +1,10 @@
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+provision rc=1
+Error: Custom { kind: InvalidInput, error: "local socket name length exceeds capacity of sun_path of sockaddr_un" }
+run rc=1
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg
+fm-herdr-lab: missing fleet-state tripwire for 'fm-lab-longname-176323-abcdefghijklmnop'; refusing destructive calls
+teardown rc=1
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg

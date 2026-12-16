@@ -1,0 +1,8 @@
+rc=0
+ls: cannot access '/tmp/fmh.7tYcod': No such file or directory
+fm-lab-lsd1.server.log
+name                 status   directory                                        socket
+default              unavailable /tmp/fmlongroot.6i7RMIMscKr2mk8yfY0DnxuNlqc3T6UC14emFP7e9F9Aq0qT6/a-very-long-config-directory-name/herdr /tmp/fmlongroot.6i7RMIMscKr2mk8yfY0DnxuNlqc3T6UC14emFP7e9F9Aq0qT6/a-very-long-config-directory-name/herdr/herdr.sock
+  local socket name length exceeds capacity of sun_path of sockaddr_un
+firstmate            unavailable /tmp/fmlongroot.6i7RMIMscKr2mk8yfY0DnxuNlqc3T6UC14emFP7e9F9Aq0qT6/a-very-long-config-directory-name/herdr/sessions/firstmate /tmp/fmlongroot.6i7RMIMscKr2mk8yfY0DnxuNlqc3T6UC14emFP7e9F9Aq0qT6/a-very-long-config-directory-name/herdr/sessions/firstmate/herdr.sock
+  local socket name length exceeds capacity of sun_path of sockaddr_un
