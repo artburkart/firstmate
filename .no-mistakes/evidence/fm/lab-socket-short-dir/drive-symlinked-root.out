@@ -1,0 +1,33 @@
+== S1 prepare with symlinked long root
+rc=0
+dir=/tmp/fmh.9XNPlh
+mode/owner: 700 1000 me=1000
+total 52
+drwx------ 2 onit onit  4096 Dec 16 01:47 .
+drwxrwxrwt 1 root root 40960 Dec 16 01:47 ..
+lrwxrwxrwx 1 onit onit    83 Dec 16 01:47 herdr -> /tmp/fm-live-root-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.1q9035/cfglink/herdr
+cat: /tmp/fmh.9XNPlh/other/config.yaml: No such file or directory
+cat: /tmp/fmh.9XNPlh/.hidden/h: No such file or directory
+cat: /tmp/fmh.9XNPlh/..dots/d: No such file or directory
+== S2 extra files + subdirs, then cleanup
+rc=0
+removed-all
+/tmp/fm-live-root-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.1q9035/realcfg:
+..dots
+.hidden
+herdr
+other
+
+/tmp/fm-live-root-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.1q9035/realcfg/herdr:
+sessions
+== S3 retry after partial removal (dir gone, record remains)
+rc=0
+record-cleared
+== S4 partial: herdr link removed, dir remains
+rc=0
+ls: cannot access '/tmp/fmh.WT7YHc': No such file or directory
+ls: cannot access '/tmp/fm-live-root-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.1q9035/state/fm-lab-livecheck.socket-dir': No such file or directory
+== S4b retry
+rc=0
+ls: cannot access '/tmp/fmh.WT7YHc': No such file or directory
+ls: cannot access '/tmp/fm-live-root-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.1q9035/state/fm-lab-livecheck.socket-dir': No such file or directory
