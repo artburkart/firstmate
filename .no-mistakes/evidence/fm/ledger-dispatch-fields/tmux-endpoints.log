@@ -1,0 +1,8 @@
+driver bash
+fm-clear codex
+fm-single codex
+fm-multi codex
+fm-approval codex
+fm-conflict codex
+fm-legacy codex
+fm-unlogged codex

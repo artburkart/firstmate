@@ -1,0 +1,38 @@
+127.0.0.1 - - [16/Dec/2026 01:07:20] "POST /v1/systemone HTTP/1.1" 200 -
+System One POST for clear returned rule_1 with confidence 0.93
+127.0.0.1 - - [16/Dec/2026 01:07:24] "POST /v1/systemone HTTP/1.1" 200 -
+System One POST for single returned rule_1 with confidence 0.41
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:24] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:24] "POST /v1/responses HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 01:07:28] "POST /v1/systemone HTTP/1.1" 200 -
+System One POST for multi returned rule_2 with confidence 0.41
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'high', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:28] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'high', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:28] "POST /v1/responses HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 01:07:32] "POST /v1/systemone HTTP/1.1" 200 -
+System One POST for approval returned rule_3 with confidence 0.93
+Codex Responses POST used model gpt-5 and reasoning {'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:32] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:32] "POST /v1/responses HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 01:07:36] "POST /v1/systemone HTTP/1.1" 200 -
+System One POST for clear returned rule_1 with confidence 0.93
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:37] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:37] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:43] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'medium', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:43] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'low', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:47] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'effort': 'low', 'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:47] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:51] "POST /v1/responses HTTP/1.1" 200 -
+Codex Responses POST used model gpt-5 and reasoning {'summary': 'auto'}
+127.0.0.1 - - [16/Dec/2026 01:07:51] "POST /v1/responses HTTP/1.1" 200 -

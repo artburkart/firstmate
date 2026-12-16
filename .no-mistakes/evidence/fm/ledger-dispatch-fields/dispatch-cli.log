@@ -1,0 +1,128 @@
+$ fm-dispatch-resolve.sh data/clear/brief.md --project sample
+dispatch-resolve:
+  status: clear
+  model: synthetic-choice   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Single offered profile)   confidence: 0.93
+  probabilities: rule_1=0.4 rule_2=0.2 rule_3=0.2 default=0.2
+  note: rule matched
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  profile: --harness 'codex' --model 'gpt-5' --effort 'medium'
+{"task":"clear","status":"clear","profile":{"harness":"codex","model":"gpt-5","effort":"medium"},"confidence":0.93,"suggested":null}
+$ fm-spawn.sh clear sample --mode local-only --yolo off --backend tmux --harness codex --model gpt-5 --effort medium
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+warning: {run-worktree}/.d/data/clear/launch-brief.md records no ship branch; defaulting to legacy branch fm/clear
+warning: {run-worktree}/.d/data/clear/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: clear ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned clear harness=codex kind=ship mode=local-only yolo=off window=primary:fm-clear worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/1/sample
+{"v":1,"ts":1797383243,"event":"task.dispatched","task":"clear","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":"medium","resolution":{"status":"clear","confidence":0.93,"profile":{"harness":"codex","model":"gpt-5","effort":"medium"}},"override":"default"}
+$ fm-dispatch-resolve.sh data/single/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-choice   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Single offered profile)   confidence: 0.41
+  probabilities: rule_1=0.4 rule_2=0.2 rule_3=0.2 default=0.2
+  reason: confidence 0.41 below floor 0.6
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"single","status":"ambiguous","profile":null,"confidence":0.41,"suggested":{"harness":"codex","model":"gpt-5","effort":"medium"}}
+$ fm-spawn.sh single sample --mode local-only --yolo off --backend tmux --harness codex --model gpt-5 --effort high --dispatch-override <reason>
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+warning: {run-worktree}/.d/data/single/launch-brief.md records no ship branch; defaulting to legacy branch fm/single
+warning: {run-worktree}/.d/data/single/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: single ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned single harness=codex kind=ship mode=local-only yolo=off window=primary:fm-single worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/2/sample
+{"v":1,"ts":1797383248,"event":"task.dispatched","task":"single","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":"high","resolution":{"status":"ambiguous","confidence":0.41,"profile":{"harness":"codex","model":"gpt-5","effort":"medium"}},"override":"Needs \"deeper\" reasoning"}
+$ fm-dispatch-resolve.sh data/multi/brief.md --project sample
+dispatch-resolve:
+  status: ambiguous
+  model: synthetic-choice   latency_ms: 7   tokens: -/-
+  rule: rule_2 (Several offered profiles)   confidence: 0.41
+  probabilities: rule_1=0.2 rule_2=0.4 rule_3=0.2 default=0.2
+  reason: confidence 0.41 below floor 0.6
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"multi","status":"ambiguous","profile":null,"confidence":0.41,"suggested":null}
+$ fm-spawn.sh multi sample --mode local-only --yolo off --backend tmux --harness codex --model gpt-5
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.d/data/multi/launch-brief.md records no ship branch; defaulting to legacy branch fm/multi
+warning: {run-worktree}/.d/data/multi/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: multi ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned multi harness=codex kind=ship mode=local-only yolo=off window=primary:fm-multi worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/3/sample
+{"v":1,"ts":1797383252,"event":"task.dispatched","task":"multi","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":null,"resolution":{"status":"ambiguous","confidence":0.41,"profile":null},"override":null}
+$ fm-dispatch-resolve.sh data/approval/brief.md --project sample
+dispatch-resolve:
+  status: escalate
+  model: synthetic-choice   latency_ms: 8   tokens: -/-
+  rule: rule_3 (Approval needed)   confidence: 0.93
+  probabilities: rule_1=0.2 rule_2=0.2 rule_3=0.4 default=0.2
+  reason: rule requires the captain's explicit approval before dispatch
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+{"task":"approval","status":"escalate","profile":null,"confidence":0.93,"suggested":{"harness":"codex","model":"gpt-5","effort":"xhigh"}}
+$ fm-spawn.sh approval sample --mode local-only --yolo off --backend tmux --harness codex --model gpt-5 --effort medium
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.d/data/approval/launch-brief.md records no ship branch; defaulting to legacy branch fm/approval
+warning: {run-worktree}/.d/data/approval/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: approval ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned approval harness=codex kind=ship mode=local-only yolo=off window=primary:fm-approval worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/4/sample
+{"v":1,"ts":1797383256,"event":"task.dispatched","task":"approval","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":"medium","resolution":{"status":"escalate","confidence":0.93,"profile":{"harness":"codex","model":"gpt-5","effort":"xhigh"}},"override":null}
+dispatch-resolve:
+  status: clear
+  model: synthetic-choice   latency_ms: 7   tokens: -/-
+  rule: rule_1 (Single offered profile)   confidence: 0.93
+  probabilities: rule_1=0.4 rule_2=0.2 rule_3=0.2 default=0.2
+  note: rule matched
+  candidate: codex:gpt-5  provider=codex  -> eligible (quota ranking off: home declares a single shared quota)
+  profile: --harness 'codex' --model 'gpt-5' --effort 'medium'
+{"task":"conflict","status":"clear","profile":{"harness":"codex","model":"gpt-5","effort":"medium"},"confidence":0.93,"suggested":null}
+$ fm-spawn.sh conflict sample [...] --effort high
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: launch flags do not match the clear dispatch selection --harness codex --model gpt-5 --effort medium recorded in {run-worktree}/.d/data/conflict/dispatch-resolution.json; pass those flags with no raw launch command, or record this task's override with --dispatch-override <reason>
+exit=1
+No dispatch event, task metadata, or tmux window for conflict
+$ fm-spawn.sh conflict sample [...] --effort high --dispatch-override default
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: --dispatch-override default is reserved for launches that follow the resolved profile; state a reason
+exit=1
+No dispatch event, task metadata, or tmux window for conflict
+Append a second, conflicting decision and try the original profile
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+error: malformed dispatch resolution {run-worktree}/.d/data/conflict/dispatch-resolution.json for task conflict; rerun bin/fm-dispatch-resolve.sh {run-worktree}/.d/data/conflict/brief.md --project <name>
+exit=1
+No dispatch event, task metadata, or tmux window for conflict
+Disable dispatch policy and retry with the same conflicting saved file
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.d/data/conflict/launch-brief.md records no ship branch; defaulting to legacy branch fm/conflict
+warning: {run-worktree}/.d/data/conflict/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: conflict ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned conflict harness=codex kind=ship mode=local-only yolo=off window=primary:fm-conflict worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/5/sample
+{"v":1,"ts":1797383262,"event":"task.dispatched","task":"conflict","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":"medium","resolution":null,"override":null}
+$ fm-spawn.sh legacy sample [...] --effort low (legacy saved decision has no confidence, suggestion, or bound effort)
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.d/data/legacy/launch-brief.md records no ship branch; defaulting to legacy branch fm/legacy
+warning: {run-worktree}/.d/data/legacy/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: legacy ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned legacy harness=codex kind=ship mode=local-only yolo=off window=primary:fm-legacy worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/6/sample
+{"v":1,"ts":1797383267,"event":"task.dispatched","task":"legacy","kind":"ship","project":"sample","harness":"codex","model":"gpt-5","effort":"low","resolution":{"status":"clear","confidence":null,"profile":{"harness":"codex","model":"gpt-5","effort":null}},"override":"default"}
+$ fm-fleet-ledger.sh dispatched old-caller secondmate "" codex ""
+{"v":1,"ts":1797383267,"event":"task.dispatched","task":"old-caller","kind":"secondmate","project":null,"harness":"codex","model":null,"effort":null,"resolution":null,"override":null}
+Disable the fleet ledger and launch another worker
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.d
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: {run-worktree}/.d/data/unlogged/launch-brief.md records no ship branch; defaulting to legacy branch fm/unlogged
+warning: {run-worktree}/.d/data/unlogged/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode local-only - confirm its definition of done matches
+notice: unlogged ships mode=local-only while the standing posture for sample is no-mistakes - less rigor than the captain's standing posture; proceed only on a current explicit captain instruction or an intake judgment you can state
+spawned unlogged harness=codex kind=ship mode=local-only yolo=off window=primary:fm-unlogged worktree={run-worktree}/.dispatch-live/pool/.treehouse/sample-29e5fa/7/sample
+No dispatch event for unlogged
