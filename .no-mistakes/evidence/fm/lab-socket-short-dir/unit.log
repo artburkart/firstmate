@@ -2,6 +2,7 @@ ok - fm-herdr-lab: names fail closed and require the lab prefix
 ok - fm-herdr-lab: only unrelocatable socket paths are refused
 ok - fm-herdr-lab: long config uses and removes a private short directory
 ok - fm-herdr-lab: symlinked config root keeps other configuration reachable
+ok - fm-herdr-lab: a lab pane can run the helper through the inherited short root
 ok - fm-herdr-lab: a server that fails at startup reports its error without the full wait
 ok - fm-herdr-lab: a noisy server leaves a bounded log
 ok - fm-herdr-lab: provision does not hold a captured output pipe open

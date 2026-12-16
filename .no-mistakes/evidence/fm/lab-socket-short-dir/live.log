@@ -1,0 +1,20 @@
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+prov=1
+/tmp/fmh.HRhmTq:
+total 52
+drwx------ 2 onit onit  4096 Dec 16 03:37 .
+drwxrwxrwt 1 root root 40960 Dec 16 03:53 ..
+lrwxrwxrwx 1 onit onit   121 Dec 16 03:37 herdr -> /tmp/fm-herdr-lab.yrbfVs/yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy/herdr
+
+/tmp/fmh.SQHYsg:
+total 52
+drwx------ 2 onit onit  4096 Dec 16 03:47 .
+drwxrwxrwt 1 root root 40960 Dec 16 03:53 ..
+lrwxrwxrwx 1 onit onit   121 Dec 16 03:47 herdr -> /tmp/fm-herdr-lab.iCnzUw/pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp/herdr
+Error: Custom { kind: InvalidInput, error: "local socket name length exceeds capacity of sun_path of sockaddr_un" }
+run=1
+fm-herdr-lab: missing fleet-state tripwire for 'fm-lab-long-67345'; refusing destructive calls
+td=1
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg
+XDG=/tmp/longcfggLBs7XCxaM8k2CEUn1k5omDVzQ2klOa9ZeLmjjvAt6c7ENq6OdV6Pe4WgoDWInqlnI
