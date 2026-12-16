@@ -1,0 +1,8 @@
+provision rc=0
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg
+/tmp/fmh.v91ZS4
+{"id":"cli:workspace:list","result":{"type":"workspace_list","workspaces":[]}}
+run rc=0
+{"id":"cli:pane:list","result":{"panes":[],"type":"pane_list"}}
+rc=0

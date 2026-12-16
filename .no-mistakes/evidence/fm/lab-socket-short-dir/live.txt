@@ -1,20 +1,17 @@
-fm-herdr-lab: fleet-state tripwire requires exactly one running fleetx session
+fm-herdr-lab: fleet-state tripwire requires exactly one running fx session
 prov=1
-name                 status   directory                                        socket
-default              unavailable /tmp/fl.VmXmMS/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc/herdr /tmp/fl.VmXmMS/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc/herdr/herdr.sock
-  local socket name length exceeds capacity of sun_path of sockaddr_un
-fleetx               unavailable /tmp/fl.VmXmMS/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc/herdr/sessions/fleetx /tmp/fl.VmXmMS/cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc/herdr/sessions/fleetx/herdr.sock
-  local socket name length exceeds capacity of sun_path of sockaddr_un
-== /tmp/fmh.*
-total 4
-drwxr-xr-x 2 onit onit 4096 Dec 16 01:44 extradir
-ls: cannot access '/tmp/fmh.*/herdr': No such file or directory
-fm-herdr-lab: missing fleet-state tripwire for 'fm-lab-live-2227771-32629'; refusing destructive calls
+total 20
+drwxr-xr-x 5 onit onit 4096 Dec 16 07:57 .
+drwx------ 3 onit onit 4096 Dec 16 07:57 ..
+drwxr-xr-x 2 onit onit 4096 Dec 16 07:57 .hid
+drwxr-xr-x 3 onit onit 4096 Dec 16 07:57 herdr
+drwxr-xr-x 2 onit onit 4096 Dec 16 07:57 other
+drwx------ 2 onit onit 4096 Dec 16 03:37 /tmp/fmh.HRhmTq
+drwx------ 2 onit onit 4096 Dec 16 03:47 /tmp/fmh.SQHYsg
+Error: Custom { kind: InvalidInput, error: "local socket name length exceeds capacity of sun_path of sockaddr_un" }
+fm-herdr-lab: missing fleet-state tripwire for 'fm-lab-longname-abcdefg-01'; refusing destructive calls
 td=1
-/tmp/fmh.*
-after
-..dots
-.hid
+drwx------ 2 onit onit 4096 Dec 16 03:37 /tmp/fmh.HRhmTq
+drwx------ 2 onit onit 4096 Dec 16 03:47 /tmp/fmh.SQHYsg
 herdr
 other
-sessions

@@ -1,0 +1,10 @@
+rc=0
+/tmp/fmh.HRhmTq
+/tmp/fmh.SQHYsg
+fm-lab-longroot-119314-1363.server.log
+fm-lab-longroot-119756-28572.server.log
+fm-lab-longroot-120363-25186.server.log
+name                 status   directory                                        socket
+default              stopped  /tmp/longroot.6zaMHk/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/cfg/herdr /tmp/longroot.6zaMHk/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/cfg/herdr/herdr.sock
+firstmate            unavailable /tmp/longroot.6zaMHk/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/cfg/herdr/sessions/firstmate /tmp/longroot.6zaMHk/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/cfg/herdr/sessions/firstmate/herdr.sock
+  local socket name length exceeds capacity of sun_path of sockaddr_un

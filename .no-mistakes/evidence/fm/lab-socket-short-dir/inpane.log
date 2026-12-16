@@ -1,0 +1,10 @@
+~/.no-mistakes/worktrees/91d79474e1a0/01M9YXGXVDQCBH17002KVNQ9V5 $ echo XDG=$XDG_CONFIG_HOME; FM_HERDR_LAB_FLEET_SESSIO
+N=firstmate {run-worktree}/bin/fm-herdr-lab.sh run fm-lab-lo
+ngroot-120363-25186 workspace list > /tmp/inpane.out 2>&1; echo inpane_rc=$? ; ls $XDG_CONFIG_HOME | head -3
+XDG=/tmp/fmh.v91ZS4
+inpane_rc=0
+glab-cli
+herdr
+~/.no-mistakes/worktrees/91d79474e1a0/01M9YXGXVDQCBH17002KVNQ9V5 $
+---
+{"id":"cli:workspace:list","result":{"type":"workspace_list","workspaces":[{"active_tab_id":"w1:t1","agent_status":"unknown","focused":true,"label":"t","number":1,"pane_count":1,"tab_count":1,"workspace_id":"w1"}]}}
