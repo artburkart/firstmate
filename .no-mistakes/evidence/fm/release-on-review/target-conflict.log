@@ -1,0 +1,45 @@
+{run-worktree}/.release-lab/conflict
+warning: You appear to have cloned an empty repository.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/2/repo' to release it.
+{"principal":{"kind":"peer","transport":"unix","display":"uid 1000","remote_addr":"@","uid":1000,"gid":1000,"pid":278639},"account":"onit","endpoint":"unix://{run-worktree}/.release-lab/conflict.sock","pid":278426,"instance_id":"a428af5d-3a64-4437-a4f4-cffe6b3485f8","host_id":"a3d463db-eef9-49fb-9d06-0dca0c599949","started_at":"2026-12-16T18:02:52.132320655Z","rex_version":"1.0.1","api_revision":31,"exit_empty":false,"session_count":0,"tailscale":{"state":"disabled","allow_tailnet_members":false}}
+{"window_id":"window:01a28005-7a03-73bd-8605-79fe635d5edb","block_ids":["block:01a28005-7a01-7a2e-9f25-bcc66b2433fa"],"revision":2}
+Initial parked lane
+[{"window_id":"window:01a28005-79e9-72f9-bdbb-ab8d469456ce","label":"review-anchor"},{"window_id":"window:01a28005-7a03-73bd-8605-79fe635d5edb","label":"fm-lane"}]
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Opt in and poll the clean, review-ready PR
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+pr=https://github.com/example/repo/pull/7
+head=ba65374f2539921d277471752a4f40d7dec15d1a
+branch=fm/lane
+released_at=1797444173
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7 at ba65374f2539; local copy returned
+Backlog: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/conflict/pool/.treehouse/repo-8eb01b/1/repo' to release it.
+Another lane claimed slot 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+🌳 Worktree returned to pool.
+Poll review trigger: the PR has merge conflicts
+relaunched lane: PR https://github.com/example/repo/pull/7 - the PR has merge conflicts
+window=01a28005-79e5-7a6e-9c71-e22525452bf5:01a28005-904d-7e8c-9dc2-061444789be1
+worktree={run-worktree}/.release-lab/conflict/pool/.treehouse/repo-8eb01b/2/repo
+branch=fm/lane
+ba65374 Reviewed change
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: the PR has merge conflicts. Dependencies may need reinstalling.
+[{"window_id":"window:01a28005-79e9-72f9-bdbb-ab8d469456ce","label":"review-anchor"},{"window_id":"window:01a28005-9050-7623-9a2f-45a37aad98eb","label":"fm-lane"}]
+other lane private file
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-951fe501906cf70b0c4a424d209e86d7a7847b94-lane"}]
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.release-lab/conflict
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  After draining queued wakes, repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.

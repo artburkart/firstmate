@@ -1,0 +1,54 @@
+{run-worktree}/.tl
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo' to release it.
+clean head=c72a56c0b60f922106fdc945666c14a248b152f8
+Flag absent. Run watcher and inspect the existing parked lane.
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Attempt release with untracked work.
+fm-park: the local copy is dirty
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Enable release-on-review and run watcher.
+🌳 Worktree returned to pool.
+released lane: PR https://127.0.0.1/example/repo/pull/7; local copy returned
+anchor @0
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+c72a56c0b60f922106fdc945666c14a248b152f8 refs/heads/fm/lane
+branch=fm/lane
+pr=https://127.0.0.1/example/repo/pull/7
+state: paused · source: review-park · released on review: PR https://127.0.0.1/example/repo/pull/7 at c72a56c0b60f; local copy returned
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+Original slot claimed by other lane: 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Try ordinary teardown with work visible only in the open PR.
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.tl
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  After draining queued wakes, repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+REFUSED: released branch fm/lane has work not on any remote and not landed
+Trigger comment arrives while the pool is full.
+waiting lane: review activity is waiting for a free local copy
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+🌳 Worktree returned to pool.
+Free slot 2 and poll for the same trigger.
+relaunch-failed lane: PR https://127.0.0.1/example/repo/pull/7 (new comments from reviewer): error: lane's agent was stopped but the replacement did not launch; no agent is running, and its work plus the recorded progress note are preserved at {run-worktree}/.tl/pool/.treehouse/repo-744c64/2/repo
+done [at=1]: PR https://127.0.0.1/example/repo/pull/7 checks green
+paused [at=1797443234]: released on review: PR https://127.0.0.1/example/repo/pull/7 clean at c72a56c0b60f; agent stopped and local copy returned; relaunches on review activity
+working [at=1797443237]: relaunched from review park: new comments from reviewer
+worktree={run-worktree}/.tl/pool/.treehouse/repo-744c64/2/repo
+branch=fm/lane
+window=fm:fm-lane
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-72ca1fd2fe27e8e65b6d06dc401d4fe2366026ae-lane"}]
+anchor @0
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: new comments from reviewer. Dependencies may need reinstalling.

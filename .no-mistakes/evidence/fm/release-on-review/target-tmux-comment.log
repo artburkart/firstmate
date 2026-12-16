@@ -1,0 +1,34 @@
+{run-worktree}/.release-lab/comment
+warning: You appear to have cloned an empty repository.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/2/repo' to release it.
+Initial parked lane
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Watcher with home opt-in absent
+anchor @0
+fm-lane @1
+Try releasing a copy with untracked work
+fm-park: the local copy is dirty
+anchor @0
+fm-lane @1
+Opt in and poll the clean, review-ready PR
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+pr=https://github.com/example/repo/pull/7
+head=f5822d1927acccefa4e0c49f94449ba9727edcef
+branch=fm/lane
+released_at=1797444056
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7 at f5822d1927ac; local copy returned
+Backlog: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo' to release it.
+Another lane claimed slot 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Poll the comment while both slots are occupied
+relaunch-failed lane: PR https://github.com/example/repo/pull/7 (new comments from reviewer): error: lane's agent was stopped but the replacement did not launch; no agent is running, and its work plus the recorded progress note are preserved at {run-worktree}/.release-lab/comment/pool/.treehouse/repo-d8f53d/3/repo
+Failed at line 163

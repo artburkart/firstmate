@@ -1,0 +1,9 @@
+{run-worktree}/.bl
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/2/repo' to release it.
+fm-herdr-lab: cannot list Herdr sessions before provisioning 'fm-lab-rel-113717-19370'
+Prepare named Herdr lab in a fresh workspace-local configuration root
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+prepare exit=1

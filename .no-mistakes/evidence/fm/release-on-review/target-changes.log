@@ -1,0 +1,60 @@
+{run-worktree}/.release-lab/changes
+warning: You appear to have cloned an empty repository.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/2/repo' to release it.
+Initial parked lane
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Opt in and poll the clean, review-ready PR
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+pr=https://github.com/example/repo/pull/7
+head=ba65374f2539921d277471752a4f40d7dec15d1a
+branch=fm/lane
+released_at=1797444173
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7 at ba65374f2539; local copy returned
+Backlog: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/changes/pool/.treehouse/repo-4fd2f5/1/repo' to release it.
+Another lane claimed slot 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+🌳 Worktree returned to pool.
+Poll review trigger: changes were requested
+relaunched lane: PR https://github.com/example/repo/pull/7 - changes were requested
+window=fm:fm-lane
+worktree={run-worktree}/.release-lab/changes/pool/.treehouse/repo-4fd2f5/2/repo
+branch=fm/lane
+ba65374 Reviewed change
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: changes were requested. Dependencies may need reinstalling.
+anchor @0
+fm-lane @2
+                                                             ⠘⣿⣿⣷⡀⠈⠙⠿⣿⣿⣿⠟⠋⠁⢀⣠⣶⣿⣿⣿  ⣿⣿⣿⣿⣿⠟⠁
+                                                              ⠹⣿⣿⣿⣦⣀  ⠉ ⣠⣴⣾⣿⣿⣿⠿⠛⠁ ⣼⣿⣿⡟⠉
+                                                               ⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣛⠋  ⣀⣠⣾⣿⣿⡟
+                                                                  ⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠋
+                                                                          ⠉⠛⠛⠛⠛⠛⠋⠁
+
+
+
+
+
+
+
+› Ask Codex to do anything
+
+  ? for shortcuts
+other lane private file
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-fc770837ff6809e778db225eaf7da39ad818dbb7-lane"}]
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.release-lab/changes
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  After draining queued wakes, repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.

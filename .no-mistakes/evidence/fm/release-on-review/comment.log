@@ -1,0 +1,72 @@
+{run-worktree}/.tl
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo' to release it.
+clean head=4285a84ab55a232b57aeb3bd31cba618fddfbf59
+Flag absent. Run watcher and inspect the existing parked lane.
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Attempt release with untracked work.
+fm-park: the local copy is dirty
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Enable release-on-review and run watcher.
+🌳 Worktree returned to pool.
+released lane: PR https://127.0.0.1/example/repo/pull/7; local copy returned
+anchor @0
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+4285a84ab55a232b57aeb3bd31cba618fddfbf59 refs/heads/fm/lane
+branch=fm/lane
+pr=https://127.0.0.1/example/repo/pull/7
+state: paused · source: review-park · released on review: PR https://127.0.0.1/example/repo/pull/7 at 4285a84ab55a; local copy returned
+Backlog after release: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+Original slot claimed by other lane: 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Try ordinary teardown with work visible only in the open PR.
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.tl
+error: task lane's record has no spawn_gen that identifies one exact incarnation (task record {run-worktree}/.tl/state/lane.meta has 0 spawn generation fields; exactly one is required); refusing automatic teardown - relaunch the task to publish an unambiguous incarnation, then retry teardown, or pass --legacy-record once its recorded endpoint is confirmed dead or agent-less
+Trigger comment arrives while the pool is full.
+waiting lane: review activity is waiting for a free local copy
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+🌳 Worktree returned to pool.
+Free slot 2 and poll for the same trigger.
+relaunched lane: PR https://127.0.0.1/example/repo/pull/7 - new comments from reviewer
+done [at=1]: PR https://127.0.0.1/example/repo/pull/7 checks green
+paused [at=1797443467]: released on review: PR https://127.0.0.1/example/repo/pull/7 clean at 4285a84ab55a; agent stopped and local copy returned; relaunches on review activity
+working [at=1797443470]: relaunched from review park: new comments from reviewer
+window=fm:fm-lane
+worktree={run-worktree}/.tl/pool/.treehouse/repo-744c64/2/repo
+branch=fm/lane
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-72ca1fd2fe27e8e65b6d06dc401d4fe2366026ae-lane"}]
+anchor @0
+fm-lane @2
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: new comments from reviewer. Dependencies may need reinstalling.
+                                            ⣾⣿⣿⠃ ⢸⣿⣿⡇ ⢸⣿⣿⠋⠁  ⠈⠙⢻⣿⣿⣿⣶⣤⡀⠈⠻⣿⣿⣷⡄
+                                            ⢸⣿⣿⣇ ⠸⣿⣿⣷⣦⣼⣿⣿      ⢸⣿⣿⠻⢿⣿⣿⡇ ⠘⣿⣿⣿
+                                            ⠈⢿⣿⣿⣦⡀⠈⠙⠿⣿⣿⣿⣿⣄⡀  ⢀⣠⣼⣿⣿  ⣿⣿⡇  ⣿⣿⣿⠇
+                                              ⢻⣿⣿⣿⣷⣦⣀ ⠙⠻⢿⣿⣿⣶⣶⣿⣿⣿⣿⣿  ⣿⣿⡇ ⣠⣿⣿⣿
+                                              ⢸⣿⣿⡟⢿⣿⣿⣿⣶⣤⣶⣿⣿⣿⡿⠟⠉⢸⣿⣿  ⣿⣿⣷⣴⣿⣿⣿⠃
+                                              ⠘⣿⣿⣷⡀⠈⠙⠿⣿⣿⣿⠟⠋⠁⢀⣠⣶⣿⣿⣿  ⣿⣿⣿⣿⣿⠟⠁
+                                               ⠹⣿⣿⣿⣦⣀  ⠉ ⣠⣴⣾⣿⣿⣿⠿⠛⠁ ⣼⣿⣿⡟⠉
+                                                ⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣛⠋  ⣀⣠⣾⣿⣿⡟
+                                                   ⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠋
+                                                           ⠉⠛⠛⠛⠛⠛⠋⠁
+
+
+
+
+
+
+
+
+
+› Ask Codex to do anything
+
+  ? for shortcuts
+Reacquired branch head 4285a84ab55a232b57aeb3bd31cba618fddfbf59 Reviewed change
+other lane private file

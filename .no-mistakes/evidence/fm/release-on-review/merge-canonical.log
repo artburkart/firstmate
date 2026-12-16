@@ -1,0 +1,52 @@
+{run-worktree}/.tl
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/2/repo' to release it.
+clean head=36d2b912bc652dd1f5b229d4b10a264d63f9e3e0
+Flag absent. Run watcher and inspect the existing parked lane.
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Attempt release with untracked work.
+fm-park: the local copy is dirty
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Enable release-on-review and run watcher.
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+anchor @0
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+36d2b912bc652dd1f5b229d4b10a264d63f9e3e0 refs/heads/fm/lane
+branch=fm/lane
+pr=https://github.com/example/repo/pull/7
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7 at 36d2b912bc65; local copy returned
+Backlog after release: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.tl/pool/.treehouse/repo-744c64/1/repo' to release it.
+Original slot claimed by other lane: 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Try ordinary teardown with work visible only in the open PR.
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.tl
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  After draining queued wakes, repair missing watcher supervision with a foreground checkpoint: bin/fm-watch-checkpoint.sh --seconds 180.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+REFUSED: released branch fm/lane has work not on any remote and not landed
+Merge the reviewed head into the local origin and poll.
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
+armed: state/lane.check.sh
+check: {run-worktree}/.tl/state/contributions.check.sh: contributions: observation unavailable for https://github.com/example/repo/pull/7 - core read returned an unexpected shape
+check: {run-worktree}/.tl/state/lane.check.sh: merged
+cleaned up lane: PR https://github.com/example/repo/pull/7 merged; released lane and its local branch removed
+Task record removed.
+Backlog after merge cleanup: done
+Released branch removed.
+other lane private file
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]

@@ -1,0 +1,31 @@
+{run-worktree}/.bl
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/2/repo' to release it.
+rex endpoint before release: 01a27ffa-e232-7901-b16d-dd1fbbc43d8f:01a27ffa-e2c5-79b3-93b6-f4f4677f68d0 (dead)
+[{"window_id":"window:01a27ffa-e234-7c34-a46e-453e366b5b58","label":"review-anchor"},{"window_id":"window:01a27ffa-e2c7-7572-a5fa-57ec04510ede","label":"fm-lane"}]
+clean head=39147790c31d926cf5ae2004885e3f7e34c9de3d
+🌳 Worktree returned to pool.
+released lane: PR https://127.0.0.1/example/repo/pull/7; local copy returned
+[{"window_id":"window:01a27ffa-e234-7c34-a46e-453e366b5b58","label":"review-anchor"}]
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+pr=https://127.0.0.1/example/repo/pull/7
+branch=fm/lane
+endpoint_closed=1
+released_at=1797443480
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.bl/pool/.treehouse/repo-13f81e/1/repo' to release it.
+🌳 Worktree returned to pool.
+Poll for conflict after another worker claims the old copy.
+relaunched lane: PR https://127.0.0.1/example/repo/pull/7 - the PR has merge conflicts
+done [at=1]: PR https://127.0.0.1/example/repo/pull/7 checks green
+paused [at=1797443480]: released on review: PR https://127.0.0.1/example/repo/pull/7 clean at 39147790c31d; agent stopped and local copy returned; relaunches on review activity
+working [at=1797443481]: relaunched from review park: the PR has merge conflicts
+window=01a27ffa-e232-7901-b16d-dd1fbbc43d8f:01a27ffa-f54a-7f2a-8c4b-1f5b42bd645b
+worktree={run-worktree}/.bl/pool/.treehouse/repo-13f81e/2/repo
+branch=fm/lane
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-476e10ae2594eeadcc40248379e9fc4f0b6ea7d9-lane"}]
+[{"window_id":"window:01a27ffa-e234-7c34-a46e-453e366b5b58","label":"review-anchor"},{"window_id":"window:01a27ffa-f54c-7513-b1ad-baaa8fdca18c","label":"fm-lane"}]
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: the PR has merge conflicts. Dependencies may need reinstalling.
+Reacquired branch head 39147790c31d926cf5ae2004885e3f7e34c9de3d Reviewed change

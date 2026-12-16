@@ -1,0 +1,71 @@
+{run-worktree}/.release-lab/comment
+warning: You appear to have cloned an empty repository.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo' to release it.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/2/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/2/repo' to release it.
+Initial parked lane
+anchor @0
+fm-lane @1
+[{"name":"1","status":"leased","lease_holder":"lane"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Watcher with home opt-in absent
+anchor @0
+fm-lane @1
+Try releasing a copy with untracked work
+fm-park: the local copy is dirty
+anchor @0
+fm-lane @1
+Opt in and poll the clean, review-ready PR
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+[{"name":"1","status":"available","lease_holder":""},{"name":"2","status":"leased","lease_holder":"capacity"}]
+pr=https://github.com/example/repo/pull/7
+head=ba65374f2539921d277471752a4f40d7dec15d1a
+branch=fm/lane
+released_at=1797444173
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7 at ba65374f2539; local copy returned
+Backlog: in_flight
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01M9ZZ6P8TC10469ZXBJ847ZVH/.release-lab/comment/pool/.treehouse/repo-d8f53d/1/repo' to release it.
+Another lane claimed slot 1
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"capacity"}]
+Poll the comment while both slots are occupied
+waiting lane: review activity is waiting for a free local copy
+acquire_wait=1797444174
+state: paused · source: review-park · released on review: PR https://github.com/example/repo/pull/7; review activity is waiting for a free local copy
+🌳 Worktree returned to pool.
+Poll review trigger: new comments from reviewer
+relaunched lane: PR https://github.com/example/repo/pull/7 - new comments from reviewer
+window=fm:fm-lane
+worktree={run-worktree}/.release-lab/comment/pool/.treehouse/repo-d8f53d/2/repo
+branch=fm/lane
+ba65374 Reviewed change
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: new comments from reviewer. Dependencies may need reinstalling.
+anchor @0
+fm-lane @2
+                                                             ⠘⣿⣿⣷⡀⠈⠙⠿⣿⣿⣿⠟⠋⠁⢀⣠⣶⣿⣿⣿  ⣿⣿⣿⣿⣿⠟⠁
+                                                              ⠹⣿⣿⣿⣦⣀  ⠉ ⣠⣴⣾⣿⣿⣿⠿⠛⠁ ⣼⣿⣿⡟⠉
+                                                               ⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣛⠋  ⣀⣠⣾⣿⣿⡟
+                                                                  ⠉⠙⠛⠛⠛⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠋
+                                                                          ⠉⠛⠛⠛⠛⠛⠋⠁
+
+
+
+
+
+
+
+› Ask Codex to do anything
+
+  ? for shortcuts
+other lane private file
+[{"name":"1","status":"leased","lease_holder":"other"},{"name":"2","status":"leased","lease_holder":"review-24280ba451fe9e42235d9d9bfc8fa3735933da85-lane"}]
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.release-lab/comment
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  1 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  After draining queued wakes, repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+WARNING: queued wakes pending - drain them with bin/fm-wake-drain.sh before anything else.
