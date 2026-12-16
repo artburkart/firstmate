@@ -1,0 +1,9 @@
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+prov=1
+name                 status   directory                                        socket
+default              unavailable /tmp/fmlongroot.oKDuzs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/herdr /tmp/fmlongroot.oKDuzs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/herdr/herdr.sock
+  local socket name length exceeds capacity of sun_path of sockaddr_un
+total 52
+drwx------ 2 onit onit  4096 Dec 16 03:37 .
+drwxrwxrwt 1 root root 40960 Dec 16 03:40 ..
+lrwxrwxrwx 1 onit onit   121 Dec 16 03:37 herdr -> /tmp/fm-herdr-lab.yrbfVs/yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy/herdr
