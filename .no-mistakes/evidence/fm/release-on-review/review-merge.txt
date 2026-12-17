@@ -1,0 +1,20 @@
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p' to release it.
+fm-lane
+true
+Without opt-in, the parked window and lease are present.
+fm-park: the local copy is dirty
+fm-lane
+true
+{run-worktree}/.lr/state/.review-park-report-lane-1797468885-1714930
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+true
+ffbd14cfad877a0d39e837b1c9d59a2e22d36db0
+pr=https://github.com/example/repo/pull/7
+Synthetic review task. Observe only.
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p' to release it.
+cleaned up lane: PR https://github.com/example/repo/pull/7 merged; released lane and its local branch removed
+Other task workspace data
+true

@@ -1,0 +1,29 @@
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p' to release it.
+fm-lane
+true
+Without opt-in, the parked window and lease are present.
+fm-park: the local copy is dirty
+fm-lane
+true
+{run-worktree}/.lr/state/.review-park-report-lane-1797468975-1739717
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+true
+3bfe7775ac9a3cdb3d0eceacad2bca6d47721131
+pr=https://github.com/example/repo/pull/7
+# Task
+
+## Captain's intent
+Observe the instructions and wait.
+
+## Firstmate spec
+Perform no external actions.
+{run-worktree}/.lr/state/.review-park-report-lane-1797468978-1740585
+relaunched lane: PR https://github.com/example/repo/pull/7 - the head moved to 549084707065
+fm-lane
+Expected forge head: 5490847070656eedd0d49de5f2bd158186b27ae9
+Local branch head: 5490847070656eedd0d49de5f2bd158186b27ae9
+relaunched lane harness=claude from=claude model=default effort=default backend=tmux endpoint=fm:fm-lane worktree={run-worktree}/.lr/.treehouse/.treehouse/p-54bbd7/1/p
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: the head moved to 549084707065. Dependencies may need reinstalling.
+Treehouse slot 1 is leased

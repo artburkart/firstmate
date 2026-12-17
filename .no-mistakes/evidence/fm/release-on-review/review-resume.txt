@@ -1,0 +1,35 @@
+🌳 Setting up worktree...
+🌳 Leased worktree at ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p. Run 'treehouse return ~/.no-mistakes/worktrees/91d79474e1a0/01MA0QPBV1XF8JCG2HHRKKVZE8/.lr/.treehouse/.treehouse/p-54bbd7/1/p' to release it.
+fm-lane
+true
+Without opt-in, the parked window and lease are present.
+fm-park: the local copy is dirty
+fm-lane
+true
+{run-worktree}/.lr/state/.review-park-report-lane-1797468952-1735502
+🌳 Worktree returned to pool.
+released lane: PR https://github.com/example/repo/pull/7; local copy returned
+true
+13a5dd2c1b797a49d8acac11b0ebe0ea1bfcd950
+pr=https://github.com/example/repo/pull/7
+# Task
+
+## Captain's intent
+Observe the instructions and wait.
+
+## Firstmate spec
+Perform no external actions.
+relaunch-failed lane: PR https://github.com/example/repo/pull/7 could not reacquire its branch: 🌳 Worktree returned to pool.
+Resume exit 1 after 1 seconds with a 1-second fetch limit
+head=13a5dd2c1b797a49d8acac11b0ebe0ea1bfcd950
+released_at=1797468952
+resume_error=1797468953
+Project lock cleared.
+true
+relaunched lane: PR https://github.com/example/repo/pull/7 - new push
+fm-lane
+Expected forge head: 1e0273ff96f96455ec6e634deaf380d72a07af4a
+Local branch head: 1e0273ff96f96455ec6e634deaf380d72a07af4a
+relaunched lane harness=claude from=claude model=default effort=default backend=tmux endpoint=fm:fm-lane worktree={run-worktree}/.lr/.treehouse/.treehouse/p-54bbd7/1/p
+You are a fresh agent relaunched in a fresh local copy on the PR branch because: new push. Dependencies may need reinstalling.
+Treehouse slot 1 is leased
